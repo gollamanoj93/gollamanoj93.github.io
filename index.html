@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manoj Golla | Full Stack Angular Developer</title>
+<meta name="description" content="Manoj Golla - Full Stack Angular & Java developer with 9+ years building government and enterprise web applications.">
+<style>
+  :root {
+    --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc;
+    --card: #ffffff; --brand: #1d4ed8; --brand-soft: #dbeafe; --accent: #0f766e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  a { color: var(--brand); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  .skip { position: absolute; left: -999px; } .skip:focus { left: 10px; top: 10px; background: #fff; padding: 8px; z-index: 9; }
+
+  header.hero { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff; padding: 64px 0 56px; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; letter-spacing: -0.02em; }
+  .hero .role { font-size: 1.25rem; color: #bfdbfe; margin: 6px 0 18px; }
+  .hero p.lead { max-width: 720px; color: #e2e8f0; font-size: 1.05rem; }
+  .stats { display: flex; flex-wrap: wrap; gap: 28px; margin: 26px 0; }
+  .stats b { display: block; font-size: 1.6rem; color: #fff; }
+  .stats span { color: #bfdbfe; font-size: .9rem; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; background: #fff; color: var(--ink); }
+  .btn.ghost { background: transparent; color: #fff; border: 1px solid #93c5fd; }
+
+  nav.top { position: sticky; top: 0; background: rgba(255,255,255,.95); border-bottom: 1px solid var(--line); z-index: 5; }
+  nav.top ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 12px 0; overflow-x: auto; }
+  nav.top a { text-decoration: none; color: var(--muted); font-weight: 600; white-space: nowrap; }
+  nav.top a:hover { color: var(--brand); }
+
+  section { padding: 48px 0 8px; }
+  h2 { font-size: 1.6rem; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
+  .card h3 { margin: 0 0 4px; font-size: 1.2rem; }
+  .tag { display: inline-block; font-size: .78rem; font-weight: 600; padding: 3px 9px; border-radius: 99px; background: var(--brand-soft); color: #1e3a8a; margin: 3px 4px 3px 0; }
+  .tag.g { background: #ccfbf1; color: #115e59; }
+  .card ul { padding-left: 20px; margin: 10px 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .links a { font-weight: 600; text-decoration: none; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; }
+  .links a.primary { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+  .job { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 10px; padding: 20px 22px; margin-bottom: 16px; }
+  .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; }
+  .job h3 { margin: 0; font-size: 1.15rem; }
+  .job .when { color: var(--muted); font-weight: 600; font-size: .92rem; }
+  .job .who { color: var(--accent); font-weight: 600; margin: 2px 0 8px; }
+  .job p.what { margin: 6px 0; }
+  .job ul { margin: 8px 0 4px; padding-left: 20px; }
+
+  .skills { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .skills h3 { font-size: 1rem; margin: 0 0 8px; }
+
+  footer { margin-top: 48px; background: #0f172a; color: #cbd5e1; padding: 36px 0; }
+  footer a { color: #93c5fd; }
+  @media print { nav.top, .btns { display: none; } header.hero { background: #fff; color: #000; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Manoj Golla</h1>
+    <p class="role">Full Stack Angular Developer · Angular · Java / Spring Boot · .NET · AI-assisted development</p>
+    <p class="lead">I build accessible, secure web applications for government and enterprise clients, from the Angular front end to Spring Boot and .NET APIs in the cloud. Right now I'm modernizing Tennessee's long-term care system (PERLSS) with Deloitte.</p>
+    <div class="stats">
+      <div><b>9+ years</b><span>building web applications</span></div>
+      <div><b>5 clients</b><span>government, finance, education</span></div>
+      <div><b>2 live apps</b><span>built and launched on my own</span></div>
+    </div>
+    <div class="btns">
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn ghost" href="mailto:manoj.gomailme@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://github.com/gollamanoj93" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/manoj-golla-859056256/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<nav class="top" aria-label="Sections">
+  <div class="wrap"><ul>
+    <li><a href="#projects">My apps</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></div>
+</nav>
+
+<main id="main" class="wrap">
+
+<section id="projects">
+  <h2>Apps I built on my own</h2>
+  <p class="sub">I designed, built and launched these myself. Both are live, so you can open and use them.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>InkDiary</h3>
+      <p><b>A personal diary and planner for web and Android.</b> You write a daily diary, see your days on a month, week or day calendar, keep contacts, scan paper documents with the phone camera into PDFs, and get reminders. You can try it as a guest without signing up.</p>
+      <ul>
+        <li>One Angular codebase runs as both the website and the Android app (Capacitor)</li>
+        <li>Java Spring Boot API with PostgreSQL, sign-up with email verification and password reset</li>
+        <li>Hosted on Azure (Container Apps, Static Web Apps, Blob Storage, Key Vault), deployed automatically by GitHub Actions</li>
+      </ul>
+      <span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">Azure</span><span class="tag">Capacitor</span>
+      <div class="links">
+        <a class="primary" href="https://ink-diary.com" target="_blank" rel="noopener">Open live app</a>
+        <a href="https://github.com/gollamanoj93/InkDiary" target="_blank" rel="noopener">Code on GitHub</a>
+      </div>
+    </article>
+    <article class="card">
+      <h3>Fresh Shop</h3>
+      <p><b>A simple online store for a small business.</b> Customers browse products, pick quantities, add them to a cart and send an order with their name, phone and address. No payment step is needed. The owner signs in to an admin page to add products with photos, see new orders and update each order's status.</p>
+      <ul>
+        <li>Angular with Angular Material for a clean, mobile-friendly layout</li>
+        <li>Firebase Auth, Firestore and Hosting, with security rules so only approved admins can change data</li>
+      </ul>
+      <span class="tag">Angular</span><span class="tag">Angular Material</span><span class="tag">Firebase</span>
+      <div class="links">
+        <a class="primary" href="https://shop-a9a31.web.app" target="_blank" rel="noopener">Open live app</a>
+        <a href="https://github.com/gollamanoj93/shop" target="_blank" rel="noopener">Code on GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="sub">Where I've worked, what each system does, and what I built. Where a project serves the public, there's a link to its public page.</p>
+
+  <article class="job">
+    <div class="job-head"><h3>Full Stack Angular Developer</h3><span class="when">Feb 2024 – Present</span></div>
+    <div class="who">Deloitte · State of Tennessee (TennCare), Nashville, TN</div>
+    <p class="what"><b>PERLSS</b> is TennCare's system that decides who qualifies for long-term care services: help for people who can no longer manage daily living activities on their own.</p>
+    <ul>
+      <li>Led the move to Angular 22: standalone components, signals and lazy/deferred loading for faster, easier-to-maintain screens</li>
+      <li>Made screens accessible (WCAG 2.1/2.2, ARIA, keyboard navigation) using the U.S. Web Design System (USWDS)</li>
+      <li>GraphQL with RxJS, NgRx state, MSAL / Azure AD sign-in, AWS S3 file upload and download through REST APIs</li>
+      <li>Production support for a critical state system: root-causing incidents, shipping fixes and checking releases</li>
+      <li>Used AI tools (Copilot, AI agents) to speed up debugging, refactoring and planning</li>
+    </ul>
+    <span class="tag">Angular 22</span><span class="tag">USWDS</span><span class="tag">GraphQL</span><span class="tag">Spring Boot</span><span class="tag">AWS S3</span><span class="tag g">Accessibility</span>
+    <div class="links">
+      <a href="https://www.tn.gov/tenncare/long-term-services-supports.html" target="_blank" rel="noopener">TennCare Long-Term Services (public page)</a>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="job-head"><h3>Angular Lead Developer</h3><span class="when">Dec 2022 – Jan 2024</span></div>
+    <div class="who">Fidelity Investments, Raleigh, NC</div>
+    <p class="what"><b>Unified Acquisition Platform:</b> brings in data files from many vendors and turns them into one standard format for market analysis.</p>
+    <ul>
+      <li>Built the Angular application from scratch: project structure, reusable components and lazy-loaded modules</li>
+      <li>Playwright end-to-end tests across Chromium, Firefox and WebKit</li>
+      <li>Spring REST APIs and SQL (stored procedures, views, indexes); Next.js + Material UI server-rendered pages</li>
+    </ul>
+    <span class="tag">Angular</span><span class="tag">Micro Frontends</span><span class="tag">Playwright</span><span class="tag">Next.js</span><span class="tag">Spring</span>
+    <div class="links"><a href="https://www.fidelity.com" target="_blank" rel="noopener">Fidelity Investments</a></div>
+  </article>
+
+  <article class="job">
+    <div class="job-head"><h3>Full Stack Angular Developer</h3><span class="when">Apr 2021 – Nov 2022</span></div>
+    <div class="who">Nelnet, Dallas, TX</div>
+    <p class="what"><b>School cafeteria app:</b> lets parents and students pre-order school meals from a calendar, and handles billing for the services they use.</p>
+    <ul>
+      <li>Built the calendar pages and a recurring scheduler for menu items</li>
+      <li>AG Grid with server-side paging, sorting, filtering and export; PDF reports from several screens</li>
+      <li>Jest tests at 80% coverage, Puppeteer end-to-end tests, and upgrades from Angular 11 to 13+ in an Nx monorepo</li>
+    </ul>
+    <span class="tag">Angular</span><span class="tag">AG Grid</span><span class="tag">Jest</span><span class="tag">Nx</span><span class="tag">Java</span>
+    <div class="links"><a href="https://www.factsmgt.com" target="_blank" rel="noopener">Nelnet FACTS (school services)</a></div>
+  </article>
+
+  <article class="job">
+    <div class="job-head"><h3>Full Stack Developer</h3><span class="when">Nov 2020 – Apr 2021</span></div>
+    <div class="who">A.O. Smith, Nashville, TN</div>
+    <ul>
+      <li>Angular micro front ends with NgRx, reactive forms, dynamic routing and Azure AD sign-in</li>
+      <li>Blazor and Razor pages; document and photo upload and download with .NET Core</li>
+      <li>Test-driven development using SOLID principles</li>
+    </ul>
+    <span class="tag">Angular</span><span class="tag">.NET Core</span><span class="tag">Blazor</span><span class="tag">NgRx</span>
+    <div class="links"><a href="https://www.aosmith.com" target="_blank" rel="noopener">A.O. Smith</a></div>
+  </article>
+
+  <article class="job">
+    <div class="job-head"><h3>Full Stack Developer</h3><span class="when">Sep 2017 – Oct 2020</span></div>
+    <div class="who">State of Tennessee, Nashville, TN</div>
+    <p class="what"><b>CERF (Compliance Examination Risk Focus):</b> helps state examiners review companies, write the Report of Examination and decide on licenses.</p>
+    <ul>
+      <li>Report-of-examination screens by user role, with a rich text editor (Quill) that accepts images and pasted Excel content</li>
+      <li>RESTful Web APIs for all CRUD operations, NgRx state and route guards</li>
+      <li>Azure Functions proof of concept, and Balsamiq wireframes for new screens</li>
+    </ul>
+    <span class="tag">Angular</span><span class="tag">Web API</span><span class="tag">NgRx</span><span class="tag">Azure</span>
+    <div class="links">
+      <a href="https://www.tn.gov/commerce/insurance/company-resources/company-examinations.html" target="_blank" rel="noopener">TN Company Examinations (public page)</a>
+    </div>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">Tools I use every day, plus what I've used in production.</p>
+  <div class="skills">
+    <div class="card"><h3>Front end</h3><span class="tag">Angular 2–22</span><span class="tag">TypeScript</span><span class="tag">RxJS</span><span class="tag">NgRx</span><span class="tag">Signals</span><span class="tag">React</span><span class="tag">Redux</span><span class="tag">Next.js</span><span class="tag">Vue</span><span class="tag">Angular Material</span><span class="tag">AG Grid</span><span class="tag">USWDS</span><span class="tag">HTML5 / CSS3</span></div>
+    <div class="card"><h3>Back end</h3><span class="tag">Java 11/21</span><span class="tag">Spring Boot</span><span class="tag">JPA / Hibernate</span><span class="tag">Microservices</span><span class="tag">REST</span><span class="tag">GraphQL</span><span class="tag">C# / .NET 8</span><span class="tag">ASP.NET Core</span><span class="tag">Node.js</span></div>
+    <div class="card"><h3>Cloud &amp; data</h3><span class="tag">Azure</span><span class="tag">AWS S3</span><span class="tag">Google Cloud</span><span class="tag">Kubernetes</span><span class="tag">Firebase</span><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">MongoDB</span></div>
+    <div class="card"><h3>AI &amp; quality</h3><span class="tag g">LangChain</span><span class="tag g">LangGraph</span><span class="tag g">RAG</span><span class="tag g">MCP tools</span><span class="tag g">GitHub Copilot</span><span class="tag">Jest</span><span class="tag">Playwright</span><span class="tag">Puppeteer</span><span class="tag">WCAG 2.2</span><span class="tag">Git / Azure DevOps</span><span class="tag">Jenkins</span></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card"><h3>M.S., Computer Information Systems</h3><p>Bellevue University, Omaha, Nebraska · 2016 · GPA 3.5</p></div>
+    <div class="card"><h3>B.Tech., Electronics &amp; Communication Engineering</h3><p>Jawaharlal Nehru Technological University, India · 2014</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2 style="color:#fff">Let's talk</h2>
+    <p>I'm open to Full Stack, Angular and Java roles. The fastest way to reach me is email.</p>
+    <p>
+      <a href="mailto:manoj.gomailme@gmail.com">manoj.gomailme@gmail.com</a> ·
+      <a href="https://www.linkedin.com/in/manoj-golla-859056256/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/gollamanoj93" target="_blank" rel="noopener">github.com/gollamanoj93</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
